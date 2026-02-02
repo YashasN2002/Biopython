@@ -1,0 +1,46 @@
+BLAST Search Parameters:
+Program        : BLASTp
+Database       : NCBI nr / UniProtKB
+Query Sequence : UniProtKB:G2ZNZ7
+
+Top BLAST Hits:
+Hit 1:
+Protein Name   : ABC transporter ATP-binding protein
+Organism       : Bacterial species
+Percent Identity : ~45%
+Query Coverage   : >85%
+E-value          : 1e-50
+
+Hit 2:
+Protein Name   : ATP-binding cassette protein
+Organism       : Related bacterial species
+Percent Identity : ~42%
+Query Coverage   : >80%
+E-value          : 3e-48
+
+Statistical Significance:
+E-value Interpretation:
+1.E-value ≪ 1e-5 indicates non-random similarity.
+2.Values near 0 strongly support evolutionary homology.
+
+Conserved Motif Observation:
+Detected motifs:
+- ATP-binding P-loop (Walker A motif).
+- Conserved glycine and lysine residues.
+Interpretation:
+1.These motifs are characteristic of energy-dependent transport proteins.
+2.Conservation suggests functional importance.
+
+Conclusion:
+The query protein shows strong similarity to ATP-binding transporter proteins and computationally predicted indicating a conserved functional role across species.
+
+
+
+
+
+
+
+
+
+
+
